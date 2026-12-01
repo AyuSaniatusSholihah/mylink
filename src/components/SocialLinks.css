@@ -91,3 +91,15 @@
 .social-card--instagram { background: linear-gradient(145deg, #7fa8a0, #5e8d85); }
 .social-card--tiktok    { background: linear-gradient(145deg, #6a8fa0, #4a7080); }
 .social-card--strava    { background: linear-gradient(145deg, #7a9fa6, #527c84); }
+
+@media (min-width: 640px) {
+  .social-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    padding-top: 8px;
+  }
+
+  .social-card {
+    padding: 22px 10px 16px;
+  }
+}
