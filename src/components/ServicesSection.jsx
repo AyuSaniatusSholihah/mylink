@@ -278,20 +278,23 @@ export default function ServicesSection({ initialServiceId, onClearInitialServic
               className={`service-card service-card--${service.theme}`}
               onClick={() => openServiceModal(service)}
             >
-              <span className="service-card__badge">{service.badge}</span>
-
-              <div className="service-card__art">
+              <div className={`service-card__stage stage--${service.theme}`}>
+                <span className="service-card__badge">{service.badge}</span>
                 <CuteIllustration type={service.iconType} className="service-card__svg" />
               </div>
 
               <div className="service-card__body">
+                <span className={`service-card__kicker kicker--${service.theme}`}>
+                  {service.kicker}
+                </span>
                 <h3 className="service-card__title">{service.title}</h3>
                 <p className="service-card__desc">{service.shortDesc}</p>
               </div>
 
               <div className="service-card__footer">
-                <span>{service.isLaptopRental ? 'Pilih Jam / Hari' : 'Pesan via WA'}</span>
-                <span className="service-card__arrow">→</span>
+                <span className={`service-card__cta cta--${service.theme}`}>
+                  {service.isLaptopRental ? 'Atur Jam / Hari' : 'Pesan via WA'} →
+                </span>
               </div>
             </button>
           ))}

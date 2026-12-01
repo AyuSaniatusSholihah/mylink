@@ -24,6 +24,7 @@ export const LAPTOP_RENTAL_CONFIG = {
 export const SERVICES = [
   {
     id: 'sewa-laptop',
+    kicker: 'RENTAL LAPTOP',
     title: 'Sewa Laptop',
     category: 'sewa',
     badge: '15k/jam • 200k/hari',
@@ -35,10 +36,11 @@ export const SERVICES = [
   },
   {
     id: 'turnitin',
-    title: 'Cek Turnitin',
+    kicker: 'CEK PLAGIARISME',
+    title: 'Jasa Cek Turnitin',
     category: 'dokumen',
     badge: 'No Repository',
-    shortDesc: 'Cek plagiarisme cepat & aman (no-repo) lengkap dengan hasil PDF.',
+    shortDesc: 'Cek similarity cepat & aman (no-repo) lengkap dengan hasil PDF.',
     theme: 'teal',
     iconType: 'shield',
     optionsLabel: 'Pilih Kebutuhan',
@@ -47,9 +49,10 @@ export const SERVICES = [
   },
   {
     id: 'rapikan-dokumen',
+    kicker: 'FORMAT WORD / DOCS',
     title: 'Rapikan Dokumen',
     category: 'dokumen',
-    badge: 'Word / Docs',
+    badge: 'Margin • Daftar Isi',
     shortDesc: 'Perapian margin, spasi, heading, daftar isi otomatis & tata letak.',
     theme: 'warm',
     iconType: 'doc',
@@ -60,6 +63,7 @@ export const SERVICES = [
   },
   {
     id: 'nomor-halaman',
+    kicker: 'PENOMORAN SKRIPSI',
     title: 'Nomor Halaman',
     category: 'dokumen',
     badge: 'Romawi & Angka',
@@ -72,6 +76,7 @@ export const SERVICES = [
   },
   {
     id: 'daftar-pustaka',
+    kicker: 'SITASI & REFERENSI',
     title: 'Daftar Pustaka',
     category: 'dokumen',
     badge: 'APA • IEEE • Mendeley',
@@ -84,9 +89,10 @@ export const SERVICES = [
   },
   {
     id: 'buat-surat',
+    kicker: 'SURAT & DOKUMEN',
     title: 'Buat Surat & Sejenisnya',
     category: 'dokumen',
-    badge: 'Resmi & Umum',
+    badge: 'Resmi & Lamaran',
     shortDesc: 'Surat lamaran kerja, surat izin, undangan resmi, surat organisasi, dll.',
     theme: 'rose',
     iconType: 'mail',
@@ -96,9 +102,10 @@ export const SERVICES = [
   },
   {
     id: 'buku-panduan',
+    kicker: 'GUIDEBOOK & MODUL',
     title: 'Buku Panduan',
     category: 'dokumen',
-    badge: 'Layout & Desain',
+    badge: 'Layout & Cover',
     shortDesc: 'Pembuatan & layout buku panduan acara, modul, atau guidebook rapi.',
     theme: 'sage',
     iconType: 'guide',
@@ -108,9 +115,10 @@ export const SERVICES = [
   },
   {
     id: 'proposal-sponsor',
+    kicker: 'EVENT & SPONSORSHIP',
     title: 'Proposal Sponsor',
     category: 'dokumen',
-    badge: 'Event & Organisasi',
+    badge: 'Siap Kirim PDF',
     shortDesc: 'Susun & desain proposal sponsorship menarik untuk acara atau kampus.',
     theme: 'warm',
     iconType: 'proposal',
@@ -120,9 +128,10 @@ export const SERVICES = [
   },
   {
     id: 'design-figma',
+    kicker: 'UI/UX & PROTOTYPE',
     title: 'Jasa Design in Figma',
     category: 'desain',
-    badge: 'UI/UX & Prototype',
+    badge: 'Figma Desain',
     shortDesc: 'Desain UI/UX website atau aplikasi mobile, wireframe & prototype Figma.',
     theme: 'teal',
     iconType: 'figma',
@@ -132,6 +141,7 @@ export const SERVICES = [
   },
   {
     id: 'web-design',
+    kicker: 'WEBSITE CUSTOM',
     title: 'Web Design',
     category: 'desain',
     badge: 'Landing Page & Bio',
@@ -144,7 +154,8 @@ export const SERVICES = [
   },
   {
     id: 'kartu-ucapan',
-    title: 'Kartu Ucapan Ulang Tahun',
+    kicker: 'HADIAH & UCAPAN',
+    title: 'Kartu Ucapan Ultah',
     category: 'desain',
     badge: 'Digital & Web',
     shortDesc: 'Kartu ucapan ulang tahun custom foto, ilustrasi & ucapan spesial.',
